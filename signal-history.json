@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-14",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Alté Arts – Africa’s Youth‑Driven Cultural Export",
-        "TITLE: Global Museum Alliance – Institutional Power Shift",
-        "TITLE: Wellness‑Centric Economy – $2.7 T Growth Trajectory"
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "channel": "trends",
-      "topics": [
-        "TITLE: “Costume Loading” TikTok Reveal Remix",
-        "TITLE: Ty Jerome Scoring Breakout Highlights",
-        "TITLE: “Breakout” Keyword Surge on TikTok SEO"
-      ]
-    },
-    {
       "date": "2026-11-15",
       "channel": "culture",
       "topics": [
@@ -329,6 +311,42 @@
         "TITLE: OIO Group Teams Up with W Group for Luxury‑Web3 Fusion",
         "TITLE: NOVA Unveils TrustNOVA NFT‑Web3 Platform",
         "TITLE: Crypto Rabbits Push NFT Merch Into Everyday Wear"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "social",
+      "topics": [
+        "TITLE: Instagram Stories Multi‑Select Rollout",
+        "TITLE: Mobile Custom Shorts Thumbnails on YouTube",
+        "TITLE: “Unfortunately I Do Love…” Confession Trend Spreads"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "culture",
+      "topics": [
+        "TITLE: AI‑Powered Personal Shopping Becomes Default",
+        "TITLE: Real‑World Community Pull Over Digital Fatigue",
+        "TITLE: Trust, Transparency & Control as Core Purchase Currency"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "ai",
+      "topics": [
+        "TITLE: OpenAI Images 2.6 Adds Native GIF Generation",
+        "TITLE: Gemini Robotics 2.5 Powers Interactive AI Worlds",
+        "TITLE: Vertex AI Launches Gemma 4 26B Multimodal Model"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "web3",
+      "topics": [
+        "TITLE: Nick Steele’s “Vision Vault” NFT Drop",
+        "TITLE: Crypto Evangelist Hub Joins Brand Partnership Program",
+        "TITLE: OIO Group Links Luxury Cars to Web3 Finance"
       ]
     }
   ]
