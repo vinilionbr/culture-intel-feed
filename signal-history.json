@@ -1,15 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-15",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Legacy Lineage Drives Authentic Brand Storytelling",
-        "TITLE: Regional Civil‑Rights Museums Elevate Local Identity",
-        "TITLE: Trans‑Continental Museum Alliances Shape Global Culture"
-      ]
-    },
-    {
       "date": "2026-11-16",
       "channel": "culture",
       "topics": [
@@ -347,6 +338,24 @@
         "TITLE: Nick Steele’s “Vision Vault” NFT Drop",
         "TITLE: Crypto Evangelist Hub Joins Brand Partnership Program",
         "TITLE: OIO Group Links Luxury Cars to Web3 Finance"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "culture",
+      "topics": [
+        "TITLE: AI‑Empowered Personal Agency",
+        "TITLE: Cross‑Cultural Creative Collaboration",
+        "TITLE: Values‑First Social Commerce"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "trends",
+      "topics": [
+        "TITLE: Veterans Day Tribute Wave",
+        "TITLE: Fortnite “Pirate Token” Frenzy",
+        "TITLE: “Free Electric Willy” House‑Beat Surge"
       ]
     }
   ]
