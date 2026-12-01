@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-16",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Global Museum Alliances Redefine Cultural Authority",
-        "TITLE: Manosphere’s Post‑MAGA Gender Re‑orientation",
-        "TITLE: On‑the‑Go Snacking Becomes Lifestyle Standard"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "channel": "web3",
-      "topics": [
-        "TITLE: Creators Flock to OpenSea After Blur’s Exit",
-        "TITLE: World ID Rolls Out Zoom‑Verification Suite",
-        "TITLE: Pudgy Penguins Announces New Retail Partnerships"
-      ]
-    },
-    {
       "date": "2026-11-17",
       "channel": "social",
       "topics": [
@@ -356,6 +338,15 @@
         "TITLE: Veterans Day Tribute Wave",
         "TITLE: Fortnite “Pirate Token” Frenzy",
         "TITLE: “Free Electric Willy” House‑Beat Surge"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Handcrafted Creativity Becomes Luxury",
+        "TITLE: “UG K‑Pop” – DIY Korean Pop Rebellion",
+        "TITLE: Local Proof Over Global Convenience"
       ]
     }
   ]
