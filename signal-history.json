@@ -1,40 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-17",
-      "channel": "social",
-      "topics": [
-        "TITLE: Re‑upload Anything, Anytime on Instagram"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Global Museum Alliances Redefine Cultural Authority",
-        "TITLE: The New Food Movement – From Omnivore to Food‑Sovereignty",
-        "TITLE: Portable‑Portion Snacking Becomes Lifestyle Standard"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "channel": "trends",
-      "topics": [
-        "TITLE: Brain‑Stacking “Digital Detox” Challenge",
-        "TITLE: “Costume Loading” Reveal Remix",
-        "TITLE: MarryMe Chicken Quick‑Fire Recipe"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "channel": "ai",
-      "topics": [
-        "TITLE: Apple Siri Gets Conversational Recall & New Languages",
-        "TITLE: Cloudflare Launches Clairic Extraction Model Preview",
-        "TITLE: Gemini 4 Carbon Hits General Availability"
-      ]
-    },
-    {
       "date": "2026-11-18",
       "channel": "social",
       "topics": [
@@ -347,6 +313,42 @@
         "TITLE: Handcrafted Creativity Becomes Luxury",
         "TITLE: “UG K‑Pop” – DIY Korean Pop Rebellion",
         "TITLE: Local Proof Over Global Convenience"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "channel": "social",
+      "topics": [
+        "TITLE: Instagram Expands Reels to 90‑Minute Long‑Form",
+        "TITLE: YouTube Shorts Gets AI‑Powered Remix Tool",
+        "TITLE: TikTok Rolls Out Daily Screen‑Time Limits for Teens"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Trust‑Centric Consumption Takes the Driver’s Seat",
+        "TITLE: Wellness as a Core Economic Engine",
+        "TITLE: Omnichannel Commerce Becomes a Unified Lifestyle Platform"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “LOUDER 2K” Audio Challenge",
+        "TITLE: Brazil’s #tiktokshopbr1212 Surge",
+        "TITLE: #ENEM 2026 Study‑Hack Wave"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "channel": "ai",
+      "topics": [
+        "TITLE: ChatCut Launches Conversational Video Editor",
+        "TITLE: Sber Kandinsky 6.5 Boosts AI Image & Video Creation",
+        "TITLE: NVIDIA Nemotron‑Labs‑Image‑30B‑A3B Goes Public"
       ]
     }
   ]
