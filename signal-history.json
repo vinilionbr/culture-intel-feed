@@ -1,33 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-18",
-      "channel": "social",
-      "topics": [
-        "TITLE: “Wipe the Lens” – Instant Reveal Hack",
-        "TITLE: “Let’s…” – Invitation Carousel Trend",
-        "TITLE: Carousel Dominance on LinkedIn"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Community‑Powered Art Ecosystems Rise",
-        "TITLE: Electronic‑Music Culture Becomes Lifestyle Hub",
-        "TITLE: Reliability & Transparency as Core Trust Currency"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "channel": "ai",
-      "topics": [
-        "TITLE: GPT‑6.2 Astra & Sol Launch",
-        "TITLE: Google Video‑Gen Model Hits Adobe Firefly",
-        "TITLE: Tencent Hy4 Flash for Low‑Cost Multimodal Creation"
-      ]
-    },
-    {
       "date": "2026-11-19",
       "channel": "culture",
       "topics": [
@@ -349,6 +322,42 @@
         "TITLE: ChatCut Launches Conversational Video Editor",
         "TITLE: Sber Kandinsky 6.5 Boosts AI Image & Video Creation",
         "TITLE: NVIDIA Nemotron‑Labs‑Image‑30B‑A3B Goes Public"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "channel": "social",
+      "topics": [
+        "TITLE: Threads Live Q&A Beta Launch",
+        "TITLE: X Tests Professional History Tags",
+        "TITLE: Instagram Stories 15‑Minute Edit Window"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Confidence‑Driven Consumption",
+        "TITLE: Community Belonging as Status Capital",
+        "TITLE: Hyper‑Personalized Sustainable Shopping"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “Noru Piano” Emotional Reveal Trend",
+        "TITLE: “Yorm Deep‑House” Night‑Out Reel Wave",
+        "TITLE: Black‑Friday “Early Deals” Countdown Buzz"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "channel": "web3",
+      "topics": [
+        "TITLE: Hedmons Redefines On‑Chain Ownership",
+        "TITLE: The Sandbox Studio Empowers Indie Game Creators",
+        "TITLE: Humanity’s Decentralized ID Gets Mythos Backing"
       ]
     }
   ]
