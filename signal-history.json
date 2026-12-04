@@ -1,15 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-19",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Digital Heritage‑Driven Identity",
-        "TITLE: Wellness‑First Economic Surge",
-        "TITLE: Post‑Pandemic Frugal Minimalism"
-      ]
-    },
-    {
       "date": "2026-11-20",
       "channel": "culture",
       "topics": [
@@ -358,6 +349,33 @@
         "TITLE: Hedmons Redefines On‑Chain Ownership",
         "TITLE: The Sandbox Studio Empowers Indie Game Creators",
         "TITLE: Humanity’s Decentralized ID Gets Mythos Backing"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Wordless, Sensory‑First Storytelling",
+        "TITLE: Multimodal AI‑Driven Search Queries",
+        "TITLE: Heritage Poetics as Global Identity Capital"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "ai",
+      "topics": [
+        "TITLE: Canva Opens Design APIs to AI Agents",
+        "TITLE: Meshy AI Agent Crafts 3‑D Printable Toys",
+        "TITLE: Creatify Max AI Teammate Automates Ad Creative Production"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "web3",
+      "topics": [
+        "TITLE: AI‑Generated NFTs Celebrate ACUM Awards",
+        "TITLE: Game Lounge Unveils New Web3 Brand Identity",
+        "TITLE: Belarusian Ornament NFT Preserves Folk Heritage"
       ]
     }
   ]

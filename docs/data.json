@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:06:44.993Z",
+  "updated": "2026-12-04T11:33:47.716Z",
   "signals": [
     {
       "date": "2026-08-20",
@@ -8550,6 +8550,96 @@
       "what": "Experiment with a gated NFT drop that requires a verified Humanity ID for entry.",
       "source": "https://en.bloomingbit.io/feed/news/125793",
       "image": "https://media.bloomingbit.io/news/139af4c2-8f50-49de-93a0-dfac824eaea9.webp"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "culture",
+      "title": "Wordless, Sensory‑First Storytelling",
+      "whatIs": "A growing movement of participatory, wordless performances for children that blend movement, music, fabric and everyday objects to teach sustainability and cultural identity without spoken language.",
+      "why": "Gen Z‑Alpha families prioritize inclusive, neuro‑diverse experiences; non‑verbal narratives lower language barriers and reinforce values of environmental stewardship and shared heritage.",
+      "what": "Create multisensory, caption‑free brand experiences that teach purpose through movement.",
+      "source": "https://assitej-international.org/2026/11/12/kininso-koncepts-in-2026-building-creative-bridges-reimagining-stories-and-shaping-new-worlds-for-young-audiences",
+      "image": "https://assitej-international.org/wp-content/uploads/2026/11/Kiniso.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "culture",
+      "title": "Multimodal AI‑Driven Search Queries",
+      "whatIs": "Consumers are shifting to nuanced, image‑, video‑, and voice‑based multi‑turn AI queries, demanding richer, context‑aware answers rather than simple keyword searches.",
+      "why": "This reflects a deeper desire for instant, holistic understanding; brands must supply layered, multimedia content that AI can surface across formats, reshaping SEO and storytelling.",
+      "what": "Optimize content for visual, audio and conversational AI retrieval.",
+      "source": "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092",
+      "image": ""
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "culture",
+      "title": "Heritage Poetics as Global Identity Capital",
+      "whatIs": "Traditional forms like Korean sijo are being revitalized and exported through competitions and community‑building, positioning historic poetic structures as contemporary cultural status symbols.",
+      "why": "Millennials and Gen Z seek authentic, lineage‑based identity markers; adopting heritage art forms signals cultural literacy and differentiates personal brand narratives.",
+      "what": "Partner with heritage art initiatives to embed historic aesthetics in campaigns.",
+      "source": "https://artsmidwest.org/about/updates/meet-the-2026-midwest-culture-bearers-awardees",
+      "image": "https://artsmidwest.org/wp-content/uploads/2026/11/20260603_101825-scaled.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "ai",
+      "title": "Canva Opens Design APIs to AI Agents",
+      "whatIs": "Canva made its MCP server and design APIs generally available, letting external AI agents and developers embed Canva’s design engine directly into their products.",
+      "why": "Creators can now generate professional graphics on‑the‑fly inside chatbots, voice assistants, or custom workflow tools, turning any conversation into a ready‑to‑use visual asset.",
+      "what": "Build a “design‑in‑chat” shortcut that auto‑creates social‑post images from user prompts.",
+      "source": "https://thenextweb.com/news/canva-mcp-ai-agents-developers",
+      "image": "https://media.thenextweb.com/2026/11/canva-mcp-any-assistant-graphic.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "ai",
+      "title": "Meshy AI Agent Crafts 3‑D Printable Toys",
+      "whatIs": "Meshy released a desktop app (open beta for macOS) where an AI agent converts a short text description into a fully articulated 3‑D model, writes Blender code for moving parts, and prepares the file for slicing and printing.",
+      "why": "Marketers can instantly prototype branded merchandise or interactive giveaways, and creators can offer custom 3‑D merch without 3‑D modeling expertise.",
+      "what": "Launch a “design‑your‑own‑toy” campaign that lets fans type a description and receive a printable file.",
+      "source": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
+      "image": "https://media.thenextweb.com/2026/11/meshy-agent-desktop-app-pelican-bike.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "ai",
+      "title": "Creatify Max AI Teammate Automates Ad Creative Production",
+      "whatIs": "Creatify introduced Creatify Max, an AI‑powered teammate that lives inside the Creatify app and Slack, handling end‑to‑end paid‑ad workflows—from competitor research to multi‑platform video/image generation and automatic campaign setup across Meta, Google, TikTok, and more.",
+      "why": "Marketers can generate platform‑specific ad assets and launch full campaigns in minutes, dramatically shrinking creative turnaround and testing cycles.",
+      "what": "Run a rapid‑fire “AI‑generated ad sprint” to produce a week’s worth of cross‑platform creatives in a single Slack command.",
+      "source": "https://martech.org/the-latest-ai-powered-martech-news-and-releases",
+      "image": "https://martech.org/wp-content/uploads/2026/07/AI-roundup2-800x450.png"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "web3",
+      "title": "AI‑Generated NFTs Celebrate ACUM Awards",
+      "whatIs": "Tectona launched an AI‑crafted NFT series linked to the 2026 ACUM music awards, merging algorithmic art with a mainstream cultural event.",
+      "why": "Shows creators leveraging AI + on‑chain provenance to embed digital art in established cultural institutions, deepening audience perception of NFTs as legitimate cultural artifacts.",
+      "what": "Partner an AI art tool with a local festival to mint limited‑edition NFTs.",
+      "source": "https://alphaedgemedia.com/article/net-art-and-ai-nfts-can-they-revive-digital-culture-2026",
+      "image": "https://res.cloudinary.com/dps8st3wm/image/upload/v1795851907/articles/alpha-edge-media/6b0a84f46373148949e98227-e42e918578-331b2f1152-p3.png"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "web3",
+      "title": "Game Lounge Unveils New Web3 Brand Identity",
+      "whatIs": "Jonas Cederholm was appointed permanent CEO of Game Lounge, announcing a refreshed brand identity that emphasizes the company’s Web3‑first ethos.",
+      "why": "Signals that gaming studios are rebranding around on‑chain community ownership, indicating creators must align visual and narrative identity with decentralized participation.",
+      "what": "Redesign your channel graphics to include token‑based symbols that signal community stakes.",
+      "source": "https://www.instagram.com/p/DgewfIfiBg4",
+      "image": "https://scontent-sjc3-1.cdninstagram.com/v/t39.30808-6/928224156_2055258489225633_1169978097985035752_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TCWyF_aYAhoQ7kNvwGHnOxP&_nc_oc=Adqyv0NxdlJvnPjuJRXvA-891zQpDpy2tJXrhE5z7VdNBjW4xsaJ3mli-96Ay0Q_6M0&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=qGhe0XRbsb6gHawPLjjZ6w&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUa27BtyTWtYV2fS_5-gC9v_gBXLYZOw_AQSGhF_uPNaQ&oe=6B187B52"
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "web3",
+      "title": "Belarusian Ornament NFT Preserves Folk Heritage",
+      "whatIs": "The “Belarusian Ornament” collection dropped today, digitizing traditional Belarusian patterns into pixel‑art NFTs to safeguard and showcase cultural heritage.",
+      "why": "Demonstrates a growing trend of creators using NFTs as cultural preservation tools, turning heritage into verifiable, tradable digital assets that engage global audiences.",
+      "what": "Launch a heritage‑focused NFT series that lets collectors earn unlockable stories about the culture.",
+      "source": "https://nftcalendar.io",
+      "image": ""
     }
   ]
 }
