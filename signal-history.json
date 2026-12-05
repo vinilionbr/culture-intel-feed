@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-20",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Fluid “Between‑Homes” Identity",
-        "TITLE: AI‑Enabled Local Authenticity Networks",
-        "TITLE: Creative Land Trust as Cultural Infrastructure"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "channel": "ai",
-      "topics": [
-        "TITLE: Google Flow launches 5 visual‑storytelling tools",
-        "TITLE: Opus Clip now runs inside AI agents",
-        "TITLE: Meta’s Muse Ember lightweight agent model"
-      ]
-    },
-    {
       "date": "2026-11-21",
       "channel": "culture",
       "topics": [
@@ -376,6 +358,24 @@
         "TITLE: AI‑Generated NFTs Celebrate ACUM Awards",
         "TITLE: Game Lounge Unveils New Web3 Brand Identity",
         "TITLE: Belarusian Ornament NFT Preserves Folk Heritage"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "social",
+      "topics": [
+        "TITLE: TikTok News‑Feed Surge",
+        "TITLE: Threads Live‑Chat Expansion",
+        "TITLE: Meta’s AI‑Generated Mini‑Game App “Pocket”"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "culture",
+      "topics": [
+        "TITLE: The Return of Touch",
+        "TITLE: AI‑Enabled Personal Agency",
+        "TITLE: Hybrid Physical‑Digital Retail Fusion"
       ]
     }
   ]

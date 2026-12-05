@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:33:47.716Z",
+  "updated": "2026-12-05T04:09:19.075Z",
   "signals": [
     {
       "date": "2026-08-20",
@@ -8640,6 +8640,66 @@
       "what": "Launch a heritage‑focused NFT series that lets collectors earn unlockable stories about the culture.",
       "source": "https://nftcalendar.io",
       "image": ""
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "social",
+      "title": "TikTok News‑Feed Surge",
+      "whatIs": "TikTok — 53% of users now get news on the platform, a jump that’s outpacing Instagram and X, per latest usage data.",
+      "why": "News‑type content is now a primary driver of watch time, prompting the algorithm to boost informational short‑form videos and “news carousel” formats.",
+      "what": "Create 15‑30 sec “quick‑take” news reels on trending topics today.",
+      "source": "https://www.facebook.com/Benzinga/posts/tiktok-has-seen-the-biggest-jump-in-news-consumption-among-major-social-platform/1783123647146631",
+      "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/932449030_1908558603606879_6652466733988576698_n.png?stp=dst-jpg_tt6&cstp=mx960x1200&ctp=p600x600&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=k3j_S52gWmgQ7kNvwH7Q8jt&_nc_oc=AdqsdRsHoW2uUp7lMixrGiK21DmFgKhaUywBvtSgC0uM8oEPQT_dxKwgkNowknlnxnU&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=w-BVRGqDaA-DiVWDAp5USA&_nc_ss=7c389&oh=00_AQXL_q9Andi2L2HFHeV-b0CUMmaQ5z6Yjr3Q_bb3AaL5HA&oe=6B19755C"
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "social",
+      "title": "Threads Live‑Chat Expansion",
+      "whatIs": "Threads — New live‑chat engagement options let creators host multi‑guest audio rooms with real‑time reactions and “raise‑hand” queues.",
+      "why": "The feature mirrors the viral rise of live audio on other platforms, and Threads’ algorithm now surfaces active rooms higher in the feed, driving rapid follower growth for early adopters.",
+      "what": "Launch a 10‑minute multi‑guest “Ask Me Anything” room on a niche topic today.",
+      "source": "https://www.instagram.com/p/Dfh0bwDF1EE",
+      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/893604717_18644686303058723_1673669569669628413_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6zKauWsTGQoQ7kNvwEV-nfG&_nc_oc=AdpbFM7VeQPqtnR0HaK7hUOLu6JPrcNaLxjmd5IHw_TJ0S4CRHMpnOZRuz0Uccv-BTU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=Nt2at7hFAjdzc5xoILq9ow&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVRNYPn0zWnjqZOpqKo5LBZWT3J35aV1xzMoWOoLhxMUg&oe=6B19609C"
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "social",
+      "title": "Meta’s AI‑Generated Mini‑Game App “Pocket”",
+      "whatIs": "Facebook (Meta) — Launch of “Pocket,” an AI‑powered app that lets users create and share short mini‑games directly within the Facebook ecosystem.",
+      "why": "Interactive, shareable mini‑games boost dwell time and cross‑post potential, and the algorithm is prioritizing “Pocket” content in the News Feed for early creators.",
+      "what": "Build a simple “tap‑to‑win” game in Pocket and embed it in a brand post today.",
+      "source": "https://www.socialmediatoday.com/news/meta-announces-12th-new-app-of-2026/876094",
+      "image": ""
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "culture",
+      "title": "The Return of Touch",
+      "whatIs": "After years of digital saturation, consumers are gravitating back to tactile products and in‑person experiences, valuing physical texture, weight, and sensory interaction as a counterbalance to screen‑centric life.",
+      "why": "Touch restores a sense of authenticity and wellbeing; tactile cues trigger trust and emotional attachment, driving higher willingness to pay for “real‑world” goods.",
+      "what": "Highlight sensory‑rich product storytelling and in‑store touchpoints.",
+      "source": "https://www.quad.com/engage/the-return-of-touch",
+      "image": "https://www.quad.com/wp-content/uploads/2023/10/quad-generic-og.png"
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "culture",
+      "title": "AI‑Enabled Personal Agency",
+      "whatIs": "People are embracing AI tools to amplify their own creativity and decision‑making while actively rejecting homogenized, synthetic digital experiences that feel impersonal.",
+      "why": "This reflects a generational desire for autonomy—using AI as a personal assistant rather than a replacement—shaping expectations for transparent, user‑controlled tech.",
+      "what": "Position AI features as user‑owned extensions, not brand‑driven algorithms.",
+      "source": "https://newsroom.accenture.com/news/2026/accenture-life-trends-2027-finds-people-want-progress-in-an-ai-era-but-on-their-own-terms",
+      "image": "https://newsroom.accenture.com/news/2026/media_180fc98a470a7e513544b4b1477d79fcd5c789038.png?width=1200&#x26;format=pjpg&#x26;optimize=medium"
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "culture",
+      "title": "Hybrid Physical‑Digital Retail Fusion",
+      "whatIs": "Retail strategy is converging physical storefronts, digital marketplaces, and social‑commerce layers into seamless, experience‑first ecosystems that blur the line between online and offline shopping.",
+      "why": "Consumers expect fluid transitions—browsing online, trying in‑store, purchasing via social apps—so brands must integrate touchpoints to stay relevant across channels.",
+      "what": "Build omnichannel experiences that let shoppers move effortlessly between virtual and physical spaces.",
+      "source": "https://brand-innovators.com/events/force-27",
+      "image": "https://brand-innovators.com/wp-content/uploads/2026/11/0512-1326_FORCE_KeyArt-1024x576.png"
     }
   ]
 }
