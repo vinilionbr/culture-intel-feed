@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-21",
-      "channel": "culture",
-      "topics": [
-        "TITLE: “Alté Arts” as Global Youth Identity Hub",
-        "TITLE: “Quiet Wellness” – Health as Subtle Lifestyle Signal",
-        "TITLE: “Consumer Life Re‑Calibration” – Values‑First Purchasing"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "channel": "trends",
-      "topics": [
-        "TITLE: “Quiet on the Creek” Duet Boom",
-        "TITLE: #roblox Surge Hits TikTok",
-        "TITLE: “Self Aware” Ambient Vibe Trend"
-      ]
-    },
-    {
       "date": "2026-11-22",
       "channel": "culture",
       "topics": [
@@ -376,6 +358,33 @@
         "TITLE: The Return of Touch",
         "TITLE: AI‑Enabled Personal Agency",
         "TITLE: Hybrid Physical‑Digital Retail Fusion"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Experiential Art Moves Into Mainstream Spaces",
+        "TITLE: Niche Community Depth Over Broad Reach",
+        "TITLE: AI‑Powered Personalization Becomes Expectation"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "trends",
+      "topics": [
+        "TITLE: TikTok’s Christmas‑Song Revival",
+        "TITLE: Live Fest 2026 Hashtag Surge",
+        "TITLE: #tecnologia Tech Talk Boom"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "web3",
+      "topics": [
+        "TITLE: Doodles’ “Post‑Work” Community Playbook",
+        "TITLE: Refik Anadol Teams with Yawanawa for AI‑Art NFT",
+        "TITLE: Coinbase Defends “.BASE” as Brand‑Level Web3 Identifier"
       ]
     }
   ]
