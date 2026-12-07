@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-22",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Community‑Centric Sustainability",
-        "TITLE: Hybrid Physical‑Digital Social Spaces",
-        "TITLE: Skill‑Based Identity Economy"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "channel": "trends",
-      "topics": [
-        "TITLE: Black‑Friday TikTok Shop Surge",
-        "TITLE: Restoration‑Narrative Explosion",
-        "TITLE: “Dance With My Teacher” Challenge"
-      ]
-    },
-    {
       "date": "2026-11-23",
       "channel": "culture",
       "topics": [
@@ -385,6 +367,24 @@
         "TITLE: Doodles’ “Post‑Work” Community Playbook",
         "TITLE: Refik Anadol Teams with Yawanawa for AI‑Art NFT",
         "TITLE: Coinbase Defends “.BASE” as Brand‑Level Web3 Identifier"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Anticipation‑Driven Consumption",
+        "TITLE: Control‑Centric Subscription Fatigue",
+        "TITLE: AI‑Mediated Personal Agency Over Synthetic Uniformity"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “Paper Moon Static” Uplift Challenge",
+        "TITLE: #tecnologia Spike – Tech‑Explainer Burst",
+        "TITLE: Wham! “Last Christmas” Retro Remix Trend"
       ]
     }
   ]
