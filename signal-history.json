@@ -1,15 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-23",
-      "channel": "culture",
-      "topics": [
-        "TITLE: “Human‑First AI” – Tech as Empathy Partner",
-        "TITLE: “Purpose‑Powered Consumption” – Values as Purchase Filters",
-        "TITLE: “Hybrid Identity Curation” – Fluid Personal Branding Across Platforms"
-      ]
-    },
-    {
       "date": "2026-11-24",
       "channel": "culture",
       "topics": [
@@ -385,6 +376,15 @@
         "TITLE: “Paper Moon Static” Uplift Challenge",
         "TITLE: #tecnologia Spike – Tech‑Explainer Burst",
         "TITLE: Wham! “Last Christmas” Retro Remix Trend"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Heritage Craft Revival as Wellness Anchor",
+        "TITLE: Longevity‑Driven Upgrade Decisions",
+        "TITLE: Control‑Centric Consumption Models"
       ]
     }
   ]
