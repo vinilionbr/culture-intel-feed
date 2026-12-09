@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-24",
-      "channel": "culture",
-      "topics": [
-        "TITLE: “Human‑First AI” Becomes Lifestyle Backbone",
-        "TITLE: Sustainable “Quiet Luxury” Shifts to Circular Ownership",
-        "TITLE: “Skill‑Based Identity Economy” Replaces Job Titles"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "channel": "ai",
-      "topics": [
-        "TITLE: Gemini Education Premium Unlocks 1.5 Pro for Creators",
-        "TITLE: Open‑Weight Clairic‑Flash Adds Image‑PDF Extraction",
-        "TITLE: Liquid AI Unveils LFM3 Multimodal Foundation Model"
-      ]
-    },
-    {
       "date": "2026-11-25",
       "channel": "culture",
       "topics": [
@@ -385,6 +367,33 @@
         "TITLE: Heritage Craft Revival as Wellness Anchor",
         "TITLE: Longevity‑Driven Upgrade Decisions",
         "TITLE: Control‑Centric Consumption Models"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "culture",
+      "topics": [
+        "TITLE: AI‑Assisted Autonomy, Not Synthetic Uniformity",
+        "TITLE: DIY Digital Service Economy",
+        "TITLE: Meaning‑Driven Creative Movements"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "ai",
+      "topics": [
+        "TITLE: Meta Muse Ember 1.1 Cuts Costs, Boosts Quality",
+        "TITLE: Google Nano Banana 3 Enables Step‑by‑Step Image Refinement",
+        "TITLE: Nvidia Nemotron 4 Open‑Weight Models Open Up Custom Creator Tools"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "web3",
+      "topics": [
+        "TITLE: AstroBuddy Teams Up with Hostpay SOL",
+        "TITLE: Chiliz Adds SBI DigiTrust as Validator",
+        "TITLE: DJs Eye NFT‑Powered Music Drops"
       ]
     }
   ]
