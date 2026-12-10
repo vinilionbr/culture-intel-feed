@@ -1,42 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-25",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Digital Nostalgia Commerce",
-        "TITLE: Community‑Curated Identity Brands",
-        "TITLE: Frugal‑Wellness Consumption"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "channel": "trends",
-      "topics": [
-        "TITLE: GTA 6 Launch Hype Explosion",
-        "TITLE: Fortnite Surge Hits Italy",
-        "TITLE: Roblox Reigns as Weekly Top Hashtag"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "channel": "ai",
-      "topics": [
-        "TITLE: Suno Visuals Turns Songs Into AI‑Generated Videos",
-        "TITLE: ChatGPT Wallet Enables Agentic Shopping Experiences",
-        "TITLE: Gemini Notebook Auto‑Builds Instant Websites"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "channel": "web3",
-      "topics": [
-        "TITLE: Moca Network Teams Up with OKX Ventures",
-        "TITLE: LBank Launches “IN SYNC” Cultural Initiative",
-        "TITLE: Animoca’s “Minds” AI Agents Get Wallet Power in Hong Kong"
-      ]
-    },
-    {
       "date": "2026-11-26",
       "channel": "social",
       "topics": [
@@ -394,6 +358,42 @@
         "TITLE: AstroBuddy Teams Up with Hostpay SOL",
         "TITLE: Chiliz Adds SBI DigiTrust as Validator",
         "TITLE: DJs Eye NFT‑Powered Music Drops"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Community Participation Becomes Credibility Currency",
+        "TITLE: Demand Fragmentation into Value‑Tier Niches",
+        "TITLE: AI‑Mediated Emotional Support Replaces Traditional Dating"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "trends",
+      "topics": [
+        "TITLE: Finneas “My Moon My Man” TikTok Surge",
+        "TITLE: Yorm “Classic Deep House” Club‑Vibe Trend (UK)",
+        "TITLE: #teamworkmakesthedreamwork Hashtag Wave"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "ai",
+      "topics": [
+        "TITLE: TikTok Rolls Out AI Transparency & Likeness Detection",
+        "TITLE: Alibaba Unveils HappyWan 45‑Second AI Video Model",
+        "TITLE: Basis Expands Compass AI for End‑to‑End Ad Lifecycle"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "web3",
+      "topics": [
+        "TITLE: Chiliz Expands Fan‑Token Reach in Japan",
+        "TITLE: Animoca’s “Minds” Offer Portable AI Personas",
+        "TITLE: Impauer Launches Browser‑Based Asset Manager & Rewards"
       ]
     }
   ]
