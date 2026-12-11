@@ -1,42 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-26",
-      "channel": "social",
-      "topics": [
-        "TITLE: TikTok Profile “Makeover” Rollout",
-        "TITLE: Meta Direct: Stand‑Alone DM App for Teens",
-        "TITLE: YouTube Real‑Time View Counter"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "channel": "culture",
-      "topics": [
-        "TITLE: AI‑Personalized Experience Becomes Baseline Expectation",
-        "TITLE: Veteran‑Led “Creative Rebellion” Redefines Civic Artistry",
-        "TITLE: Explosive Growth of AI‑Only Startups Fuels “Tech‑First” Consumer Mindset"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "channel": "trends",
-      "topics": [
-        "TITLE: “BAD TIME” Slowed‑Reverb TikTok Surge",
-        "TITLE: AI Music Generators Blow Up",
-        "TITLE: Black Sesame Latte Craze"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "channel": "ai",
-      "topics": [
-        "TITLE: Google Flow Unveils 5 Visual‑Storytelling Tools",
-        "TITLE: Canva Launches Browser‑Based AI Photo & Video Editors",
-        "TITLE: Logic Pro AI Assistant Beta Rolls Out in Creator Studio"
-      ]
-    },
-    {
       "date": "2026-11-27",
       "channel": "social",
       "topics": [
@@ -394,6 +358,33 @@
         "TITLE: Chiliz Expands Fan‑Token Reach in Japan",
         "TITLE: Animoca’s “Minds” Offer Portable AI Personas",
         "TITLE: Impauer Launches Browser‑Based Asset Manager & Rewards"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "social",
+      "topics": [
+        "TITLE: Instagram Effect Builder Launches AI Effects",
+        "TITLE: X Android Adds 18‑Month Post‑Scheduling",
+        "TITLE: LinkedIn “One‑Click Reaction Beyond Network” Test"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Mobile‑First Social Discovery Dominates Purchase Funnel",
+        "TITLE: Sustainability Becomes Trust Currency",
+        "TITLE: Community Arts Residencies as Brand Credibility Hubs"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "trends",
+      "topics": [
+        "TITLE: Finneas “My Moon My Man” TikTok Surge",
+        "TITLE: Mariah Carey Christmas Comeback",
+        "TITLE: Paper Moon Static Reel Trend"
       ]
     }
   ]
