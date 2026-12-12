@@ -1,33 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-27",
-      "channel": "social",
-      "topics": [
-        "TITLE: TikTok Launches “Highlights” Collections",
-        "TITLE: Instagram Testing “Features” Tab for Creators",
-        "TITLE: Facebook’s “Content Roundup” Carousel Surge"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "channel": "culture",
-      "topics": [
-        "TITLE: AI‑Empowered Personal Agency",
-        "TITLE: Trust & Transparency as Purchase Currency",
-        "TITLE: Cross‑Cultural Fluency as Status Symbol"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "channel": "trends",
-      "topics": [
-        "TITLE: “Dai Dai” TikTok Takeover",
-        "TITLE: GTA VI Launch‑Day Fandom Flood",
-        "TITLE: Slowed “Con la Mia Baddie in Giro” Remix"
-      ]
-    },
-    {
       "date": "2026-11-28",
       "channel": "social",
       "topics": [
@@ -385,6 +358,33 @@
         "TITLE: Finneas “My Moon My Man” TikTok Surge",
         "TITLE: Mariah Carey Christmas Comeback",
         "TITLE: Paper Moon Static Reel Trend"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "culture",
+      "topics": [
+        "TITLE: The Return of Touch",
+        "TITLE: AI‑Enabled Agency, Not Automation Overload",
+        "TITLE: Emotion‑First Brand Relationships"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “Can I Ride” Dance‑Challenge Surge",
+        "TITLE: “Cozy Christmas Stroll” Holiday Vibe",
+        "TITLE: “Bow Bow Bow” Comedy Remix Trend"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "web3",
+      "topics": [
+        "TITLE: 3‑D Scanning Meets Meta‑Anchor for Brand Storytelling",
+        "TITLE: Playbook: Community‑Driven NFT Merch Drops",
+        "TITLE: NFT Art Explores Mortality, Sparks Cultural Dialogue"
       ]
     }
   ]
