@@ -1,42 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-29",
-      "channel": "social",
-      "topics": [
-        "TITLE: Instagram Stories Multi‑Select Rollout",
-        "TITLE: Mobile Custom Shorts Thumbnails on YouTube",
-        "TITLE: “Unfortunately I Do Love…” Confession Trend Spreads"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "channel": "culture",
-      "topics": [
-        "TITLE: AI‑Powered Personal Shopping Becomes Default",
-        "TITLE: Real‑World Community Pull Over Digital Fatigue",
-        "TITLE: Trust, Transparency & Control as Core Purchase Currency"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "channel": "ai",
-      "topics": [
-        "TITLE: OpenAI Images 2.6 Adds Native GIF Generation",
-        "TITLE: Gemini Robotics 2.5 Powers Interactive AI Worlds",
-        "TITLE: Vertex AI Launches Gemma 4 26B Multimodal Model"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "channel": "web3",
-      "topics": [
-        "TITLE: Nick Steele’s “Vision Vault” NFT Drop",
-        "TITLE: Crypto Evangelist Hub Joins Brand Partnership Program",
-        "TITLE: OIO Group Links Luxury Cars to Web3 Finance"
-      ]
-    },
-    {
       "date": "2026-11-30",
       "channel": "culture",
       "topics": [
@@ -385,6 +349,51 @@
         "TITLE: Ontology Launches ONT ID for Creator Identity",
         "TITLE: Crypto Rabbits Highlight Community‑First Drop Model",
         "TITLE: Kat the Poet Engineer Curates “The Culture” NFT Event"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "social",
+      "topics": [
+        "TITLE: Instagram Reels Algorithm Now Prioritises Sequential Viewing",
+        "TITLE: TikTok Launches AI‑Guarded Video Protection",
+        "TITLE: LinkedIn Tests “Micro‑Learning Carousel” Posts"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Emotional Authenticity Becomes Brand Currency",
+        "TITLE: Hispanic Multicultural Consumption Surge",
+        "TITLE: Micro‑Seasonality Redefines Purchase Timing"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "trends",
+      "topics": [
+        "TITLE: Cozy Christmas Stroll Vibes",
+        "TITLE: “I’m in Pain, Oh No, I’m in Spain” Revival",
+        "TITLE: Deni Avdija MVP Surge Buzz"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "ai",
+      "topics": [
+        "TITLE: Gemini 4 Neon Turbo‑Writes",
+        "TITLE: AWS Quick AI Workspace Launch",
+        "TITLE: Wender AI Design Generator Goes Live"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "web3",
+      "topics": [
+        "TITLE: OFF WORLD Coin‑Backed Collectibles Drop",
+        "TITLE: Crypto Rabbits Redefine Community Drops",
+        "TITLE: Roovo – A Fictional Web3 Brand Comes Alive"
       ]
     }
   ]
