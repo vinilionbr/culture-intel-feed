@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-11-30",
-      "channel": "culture",
-      "topics": [
-        "TITLE: AI‑Empowered Personal Agency",
-        "TITLE: Cross‑Cultural Creative Collaboration",
-        "TITLE: Values‑First Social Commerce"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "channel": "trends",
-      "topics": [
-        "TITLE: Veterans Day Tribute Wave",
-        "TITLE: Fortnite “Pirate Token” Frenzy",
-        "TITLE: “Free Electric Willy” House‑Beat Surge"
-      ]
-    },
-    {
       "date": "2026-12-01",
       "channel": "culture",
       "topics": [
@@ -394,6 +376,24 @@
         "TITLE: OFF WORLD Coin‑Backed Collectibles Drop",
         "TITLE: Crypto Rabbits Redefine Community Drops",
         "TITLE: Roovo – A Fictional Web3 Brand Comes Alive"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Emotion‑First Brand Transparency",
+        "TITLE: Co‑Creation as Cultural Currency",
+        "TITLE: Value‑Sensitive Holiday Evolution"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "trends",
+      "topics": [
+        "TITLE: Christmas‑Pop Remix Surge",
+        "TITLE: Bow Bow Bow Comedy Loop",
+        "TITLE: Yorm Classic Deep House Flash"
       ]
     }
   ]
