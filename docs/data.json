@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:31:00.534Z",
+  "updated": "2026-12-17T03:09:07.807Z",
   "signals": [
     {
       "date": "2026-08-20",
@@ -9600,6 +9600,66 @@
       "what": "Create a “day‑to‑night outfit change” Reel timed to the track’s drop.",
       "source": "https://metricool.com/trending-tiktok-songs-uk",
       "image": "https://metricool.com/wp-content/uploads/trending-uk-tiktok-songs-2.webp"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "culture",
+      "title": "Streaming‑Driven Discovery Economy",
+      "whatIs": "Viewers are increasingly purchasing products they see on streaming platforms, turning binge‑watching into a primary retail catalyst beyond traditional ads.",
+      "why": "Audiences now treat on‑screen moments as trusted product endorsements, blending entertainment with impulse buying and reshaping the purchase funnel.",
+      "what": "Embed shoppable moments directly into streaming content.",
+      "source": "https://www.spscommerce.com/community/articles/consumer-behavior",
+      "image": "https://us-east-1.graphassets.com/AaZQD68KNQ46abk6wQUdWz/output=format:webp/cmlq1je6no0ri06k4aueuurcd"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "culture",
+      "title": "AI‑Assisted Self‑Direction, Not Automation",
+      "whatIs": "Consumers want to harness AI for personal productivity and creativity while rejecting homogenized, synthetic digital experiences, demanding tools that amplify individuality.",
+      "why": "This reflects a generational push for agency—people see AI as a personal assistant, not a replacement, driving demand for customizable, transparent AI solutions.",
+      "what": "Position brand tech as a “personal‑AI partner” that enhances, not dictates, user expression.",
+      "source": "https://newsroom.accenture.com/news/2026/accenture-life-trends-2027-finds-people-want-progress-in-an-ai-era-but-on-their-own-terms",
+      "image": "https://newsroom.accenture.com/news/2026/media_180fc98a470a7e513544b4b1477d79fcd5c789038.png?width=1200&#x26;format=pjpg&#x26;optimize=medium"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "culture",
+      "title": "Decentralized Artist Mobility & Community‑Rooted Creation",
+      "whatIs": "A growing network of itinerant artists and mobile cultural programs is reshaping how art is produced and consumed, favoring fluid, community‑embedded experiences over fixed institutions.",
+      "why": "This shift democratizes cultural production, allowing brands to tap into localized, authentic narratives that travel with audiences across regions.",
+      "what": "Sponsor traveling pop‑up collaborations that embed brand stories within community art circuits.",
+      "source": "https://npnweb.org/october-november-2026-news",
+      "image": "https://npnweb.org/wp-content/uploads/2026-10-Oct-Nov-News-feature.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "ai",
+      "title": "Gemini Spark Beta Launches for Creators",
+      "whatIs": "Google rolled out Gemini Spark, a 24/7 personal AI agent, to trusted testers and Ultra subscribers, handling tasks autonomously across apps.",
+      "why": "Marketers can now delegate routine content‑generation, schedule posts, and draft copy via a hands‑free AI coworker, accelerating campaign turnaround without writing a line.",
+      "what": "Prompt Gemini Spark to draft your week’s social‑media calendar.",
+      "source": "https://gemini.google/release-notes",
+      "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "ai",
+      "title": "AWS Quick Adds Voice‑Mode Assistant",
+      "whatIs": "AWS announced new Quick AI workspace features, including a proactive voice‑mode assistant that can execute commands, generate drafts, and edit media directly from the desktop.",
+      "why": "Creators can now generate scripts, edit videos, or produce graphics by speaking, turning the workstation into an instant “talk‑to‑your‑AI” studio and cutting production friction.",
+      "what": "Record a voice prompt for Quick to produce a blog outline in seconds.",
+      "source": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "image": "https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "ai",
+      "title": "Gemini Agent “Mini” Co‑Workers in Google Workspace",
+      "whatIs": "Google Workspace now offers globally‑available Gemini Agent “mini” coworkers, specialized AI assistants optimized for Gemini 4 Neon, integrated into Docs, Slides, and Gmail.",
+      "why": "Marketers can instantly summon a mini‑agent to rewrite ad copy, generate slide decks, or personalize email drafts, embedding AI generation directly into everyday productivity tools.",
+      "what": "Insert a Gemini mini in a Google Doc to auto‑rewrite a product description.",
+      "source": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-2500x2500.png"
     }
   ]
 }
