@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:09:07.807Z",
+  "updated": "2026-12-18T02:04:18.259Z",
   "signals": [
     {
       "date": "2026-08-20",
@@ -9660,6 +9660,96 @@
       "what": "Insert a Gemini mini in a Google Doc to auto‑rewrite a product description.",
       "source": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
       "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-2500x2500.png"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "culture",
+      "title": "Consumers Want “Influence‑Control” Over Their Feeds",
+      "whatIs": "A growing demand for algorithmic transparency and personal agency, where shoppers curate the brands and creators that shape their discovery on visual platforms.",
+      "why": "Gen Z and Millennials view opaque recommendation engines as manipulative; owning the “gate‑keeping” of inspiration reinforces authenticity and reduces brand fatigue.",
+      "what": "Build brand‑owned discovery hubs with user‑controlled recommendation sliders.",
+      "source": "https://beautymatter.com/articles/pinterest-predicts-2027",
+      "image": "https://beautymatter.com/uploads/2026/12/seo/KwWAfLYFYHJLEiXJTQACbCEBEE1G2czeWRmbWk2J.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "culture",
+      "title": "Holiday Shopping Has Decoupled From Physical Doorbusters",
+      "whatIs": "Black Friday’s traditional in‑store rush is being replaced by a year‑round, digitally‑first “event‑shopping” model that blends Cyber‑Monday urgency with curated online experiences.",
+      "why": "Shoppers now prioritize convenience, price‑comparison tools, and seamless omnichannel checkout, eroding the scarcity‑driven impulse that once drove brick‑and‑mortar traffic.",
+      "what": "Launch limited‑time “digital drop” campaigns with integrated AR try‑ons and instant checkout.",
+      "source": "https://www.nbcnews.com/select/shopping/what-is-black-friday-rcna611184",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261117-cyber-monday-history-oo-main-07cf63.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "culture",
+      "title": "AI Ethics Backlash Fuels “Responsible‑Tech” Brand Expectations",
+      "whatIs": "Public protests against unchecked AI development (e.g., Anthropic IPO protests) signal a cultural shift toward demanding ethical safeguards and transparent AI use from brands.",
+      "why": "Consumers, especially younger cohorts, are linking brand trust to AI responsibility, influencing purchase decisions and partnership selections.",
+      "what": "Publish clear AI‑ethics guidelines and third‑party audits as core brand messaging.",
+      "source": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2305298492_b00b67-e1795782562833.jpg?resize=1200,600"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "trends",
+      "title": "“It’s a Damn Cold Night” Slow‑Mo Challenge",
+      "whatIs": "A viral TikTok trend where creators film dramatic slow‑motion clips set to Avril Lavigne’s 2002 hit “I’m With You,” emphasizing the opening lyric “It’s a damn cold night.”",
+      "why": "The nostalgic 2000s vibe is resonating with Gen Z and Millennials, driving millions of views in the past 24 hours; fashion, travel, and pet creators are jumping on it.",
+      "what": "Post a 15‑second slow‑mo scene (e.g., snowfall, city lights) synced to the lyric.",
+      "source": "https://thetab.com/2026/12/14/how-to-do-the-slow-mo-its-a-damn-cold-night-tiktok-trend-using-avril-lavignes-song",
+      "image": "https://cdn.thetab.com/uploads/2026/12/2-15.png"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "trends",
+      "title": "“Texture‑Maxxing” Crunch Food Trend",
+      "whatIs": "A rapidly spreading food‑ASMR format where creators showcase dishes that combine extreme crunch with soft chew (e.g., “crackle‑crust pizza,” “shatter‑crisp donuts”), highlighted in a CNBC feature and now exploding on TikTok reels.",
+      "why": "Viewers are obsessed with audible food textures; the hashtag #texturemaxxing is already hitting millions of plays, attracting both foodies and brand sponsors.",
+      "what": "Film a quick “before‑and‑after” bite test of a crunchy‑soft snack, emphasizing the sound.",
+      "source": "https://www.cnbc.com/2026/11/26/texture-maxxing-food-trends-gen-z.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108559844-1795692141018-gettyimages-2151618221-_alr5814.jpeg?v=1795692147&w=1920&h=1080"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "trends",
+      "title": "Cozy Christmas Stroll Vibe Overload",
+      "whatIs": "The “Cozy Christmas Stroll” instrumental by Soul Meeting is topping TikTok’s weekly sound chart (Dec 8‑14), used for holiday‑themed book hauls, décor tours, and festive makeup transformations.",
+      "why": "Seasonal content spikes now; creators using this sound see 2‑3× higher engagement, and the trend is still climbing as the holidays approach.",
+      "what": "Create a 30‑second “holiday routine” reel set to the track, tagging #CozyChristmasStroll.",
+      "source": "https://metricool.com/trending-tiktok-songs",
+      "image": "https://metricool.com/wp-content/uploads/chansons-tiktok-e1766501772338.webp"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "web3",
+      "title": "Pudgy Penguins Teams with IT’SUGAR Candy",
+      "whatIs": "The Pudgy Penguins NFT collection launched a nationwide candy collaboration with IT’SUGAR, turning digital penguins into real‑world confectionery packs.",
+      "why": "Shows brands leveraging beloved NFT mascots to bridge on‑chain fandom with everyday consumer goods, deepening fan identity through tangible, shareable experiences.",
+      "what": "Create limited‑edition physical merch that features your NFT characters and distribute via retail partners.",
+      "source": "https://www.fb101.com/pudgy-penguins-itsugar-candy-collection-stores-nationwide-302946154",
+      "image": "https://adcfyjmpjhcjsszruamo.supabase.co/storage/v1/object/public/media/ai-uploads/2026/11/mwoznecw79545bca.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "web3",
+      "title": "OT: Genesis Merges Streetwear & NFTs",
+      "whatIs": "OT: Genesis dropped a fashion‑forward NFT line that fuses street‑culture aesthetics with on‑chain ownership, positioning the collection as a lifestyle movement.",
+      "why": "Highlights a growing trend where NFT projects become cultural brands, letting collectors express identity through both digital avatars and physical apparel.",
+      "what": "Partner with a street‑wear label to release an NFT‑linked clothing capsule that unlocks exclusive digital skins.",
+      "source": "https://nftcalendar.io/event/ot-genesisnft-drop",
+      "image": ""
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "web3",
+      "title": "Community Drops Turn NFTs Into Wearable Culture",
+      "whatIs": "A recent Instagram post spotlights how creators are converting NFT drops into physical clothing and accessories, letting fans wear their digital affiliations offline.",
+      "why": "Signals a shift from pure digital collectibles to hybrid ownership, reinforcing community bonds by making on‑chain identity visible in daily life.",
+      "what": "Launch a “wear‑your‑NFT” line where token holders receive exclusive apparel tied to their wallet address.",
+      "source": "https://www.instagram.com/p/DgonIvNHP2U",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946694333_18098337218693794_6669760244199417826_n.jpg?stp=c192.0.576.576a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tzfnzI1xeloQ7kNvwF5peg-&_nc_oc=AdrorXuIkp_uFWiOsG0-iJnDFdkMv3MRF0JscqfuTmx_1JNdvBCloSKBcER9IMuc2bQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=flgtcb_zJVnUeGUBIt63AQ&_nc_ss=7c789&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXmjGdHS8WWwtlqwaF2tqdLsEHT5hdELcTvO6Za5zrkiA&oe=6B2A830E"
     }
   ]
 }

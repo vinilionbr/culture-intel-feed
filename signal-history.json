@@ -1,42 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-03",
-      "channel": "social",
-      "topics": [
-        "TITLE: Threads Live Q&A Beta Launch",
-        "TITLE: X Tests Professional History Tags",
-        "TITLE: Instagram Stories 15‑Minute Edit Window"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Confidence‑Driven Consumption",
-        "TITLE: Community Belonging as Status Capital",
-        "TITLE: Hyper‑Personalized Sustainable Shopping"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "channel": "trends",
-      "topics": [
-        "TITLE: “Noru Piano” Emotional Reveal Trend",
-        "TITLE: “Yorm Deep‑House” Night‑Out Reel Wave",
-        "TITLE: Black‑Friday “Early Deals” Countdown Buzz"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "channel": "web3",
-      "topics": [
-        "TITLE: Hedmons Redefines On‑Chain Ownership",
-        "TITLE: The Sandbox Studio Empowers Indie Game Creators",
-        "TITLE: Humanity’s Decentralized ID Gets Mythos Backing"
-      ]
-    },
-    {
       "date": "2026-12-04",
       "channel": "culture",
       "topics": [
@@ -367,6 +331,33 @@
         "TITLE: Gemini Spark Beta Launches for Creators",
         "TITLE: AWS Quick Adds Voice‑Mode Assistant",
         "TITLE: Gemini Agent “Mini” Co‑Workers in Google Workspace"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Consumers Want “Influence‑Control” Over Their Feeds",
+        "TITLE: Holiday Shopping Has Decoupled From Physical Doorbusters",
+        "TITLE: AI Ethics Backlash Fuels “Responsible‑Tech” Brand Expectations"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “It’s a Damn Cold Night” Slow‑Mo Challenge",
+        "TITLE: “Texture‑Maxxing” Crunch Food Trend",
+        "TITLE: Cozy Christmas Stroll Vibe Overload"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "web3",
+      "topics": [
+        "TITLE: Pudgy Penguins Teams with IT’SUGAR Candy",
+        "TITLE: OT: Genesis Merges Streetwear & NFTs",
+        "TITLE: Community Drops Turn NFTs Into Wearable Culture"
       ]
     }
   ]
