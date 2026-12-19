@@ -1,33 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-04",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Wordless, Sensory‑First Storytelling",
-        "TITLE: Multimodal AI‑Driven Search Queries",
-        "TITLE: Heritage Poetics as Global Identity Capital"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "channel": "ai",
-      "topics": [
-        "TITLE: Canva Opens Design APIs to AI Agents",
-        "TITLE: Meshy AI Agent Crafts 3‑D Printable Toys",
-        "TITLE: Creatify Max AI Teammate Automates Ad Creative Production"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "channel": "web3",
-      "topics": [
-        "TITLE: AI‑Generated NFTs Celebrate ACUM Awards",
-        "TITLE: Game Lounge Unveils New Web3 Brand Identity",
-        "TITLE: Belarusian Ornament NFT Preserves Folk Heritage"
-      ]
-    },
-    {
       "date": "2026-12-05",
       "channel": "social",
       "topics": [
@@ -358,6 +331,42 @@
         "TITLE: Pudgy Penguins Teams with IT’SUGAR Candy",
         "TITLE: OT: Genesis Merges Streetwear & NFTs",
         "TITLE: Community Drops Turn NFTs Into Wearable Culture"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "social",
+      "topics": [
+        "TITLE: TikTok “Close Friends” Test Gains Traction",
+        "TITLE: Snapchat 2026 Personalized Recap Goes Viral",
+        "TITLE: LumaFusion “AfterParty” Automates Multi‑Platform Cuts"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Multisensory Nostalgia Fuels Food Innovation",
+        "TITLE: Indigenous‑Led Immersive Luxury Travel",
+        "TITLE: UNESCO Heritage Wins as Authenticity Credential"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "trends",
+      "topics": [
+        "TITLE: Avril Lavigne “Complicated” TikTok Revival",
+        "TITLE: “GLOW” by nimino Sound Explosion",
+        "TITLE: Social Tonic Buzz Surge"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "ai",
+      "topics": [
+        "TITLE: Whalesync Workflows Beta Launches",
+        "TITLE: GPT‑6.3 Astra Adds Native Video & 24‑Hour Memory",
+        "TITLE: Google Adds AI‑Friendly Publisher Tools"
       ]
     }
   ]
