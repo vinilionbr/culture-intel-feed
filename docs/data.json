@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:01:06.130Z",
+  "updated": "2026-12-20T01:48:37.164Z",
   "signals": [
     {
       "date": "2026-08-20",
@@ -9870,6 +9870,96 @@
       "what": "Tag today’s blog post with the new Favorites label and monitor AI‑search metrics.",
       "source": "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092",
       "image": ""
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "social",
+      "title": "Teens Get Scroll‑Break Reminders on Instagram & Facebook",
+      "whatIs": "Meta (Instagram & Facebook) — New safety feature that pauses the feed after 15 minutes of continuous scrolling for users under 18.",
+      "why": "The algorithm now inserts forced breaks, reducing endless scroll fatigue and prompting teens to engage with “pause‑screen” content (e.g., static posts, polls) before they can continue.",
+      "what": "Publish a quick‑fire carousel or poll right before the 15‑minute mark to capture attention.",
+      "source": "https://www.goodmorningamerica.com/news/story/instagram-facebook-add-new-safety-features-teens-138954276",
+      "image": "https://i.abcnewsfe.com/a/25875ec9-2238-4132-b143-7bc51c59d9bf/meta-ap-er-261215_1797371916761_hpMain_16x9.jpg?w=992"
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "social",
+      "title": "Pinterest Predicts 2027: Self‑Discovery Aesthetic Surge",
+      "whatIs": "Pinterest — Annual “Pinterest Predicts” report unveiling 2027 micro‑trends like “Extradressed” and “Royalberry Hues,” emphasizing individualized, self‑expressive style.",
+      "why": "Pinterest’s AI‑curated discovery engine will prioritize pins that match these emerging aesthetic keywords, driving early‑trend traffic to creators who adopt them now.",
+      "what": "Create pins using the new trend tags (e.g., #Extradressed, #RoyalberryHues) and showcase mood‑board reels.",
+      "source": "https://wwd.com/fashion-news/fashion-trends/pinterest-2027-trends-royalberry-moss-boss-pixiedusted-1239476585/",
+      "image": ""
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "social",
+      "title": "TikTok “Comfort Content” Dominates 2027 Trend Report",
+      "whatIs": "TikTok (via industry report) — The “TikTok Next 2027 Trend Report” shows a surge in “comfort content” (cozy routines, low‑key storytelling) that outperforms high‑energy clips in the last 24 hours.",
+      "why": "The For You Page algorithm is rewarding slower‑paced, relatable videos with higher dwell time, boosting discoverability for creators who adopt a relaxed vibe.",
+      "what": "Film a 15‑second “day‑in‑my‑cozy‑space” clip with soft lighting and ambient sound.",
+      "source": "https://www.adweek.com/sponsored/what-the-best-brands-understand-about-trends/?itm_source=homepage&itm_medium=sponsored-slider-edge&itm_campaign=1",
+      "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/TikTok-EB-121826-HP.jpg?w=600&h=315&crop=1"
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "culture",
+      "title": "“Sleep‑Maxxing” Becomes Core Wellness Goal",
+      "whatIs": "A sustained surge in searches for sleep‑optimization tools, routines, and tech (e.g., “sleep maxxing,” “best deep conditioner for night”) signals that consumers are treating restorative sleep as a measurable performance metric, not just a health habit.",
+      "why": "Gen Z and Millennials now view sleep as a productivity lever and status symbol, linking rest quality to personal branding, mental health, and social credibility.",
+      "what": "Build content ecosystems around sleep‑science and product bundles.",
+      "source": "https://www.beautypackaging.com/exclusives/google-year-in-search-2026-top-trending-searches-in-beauty/",
+      "image": ""
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "culture",
+      "title": "Comfort‑Luxury Hybrid Footwear Trend",
+      "whatIs": "Google Trends data shows ballet flats doubling YoY while “kitten heels” and “wedges” rise sharply, indicating a long‑term consumer pivot toward shoes that blend refined style with all‑day comfort.",
+      "why": "Post‑pandemic lifestyles prioritize mobility and remote‑work‑friendly wardrobes; shoppers equate comfort with self‑care and express status through subtle, ergonomic design rather than overt logos.",
+      "what": "Highlight ergonomic design and heritage craftsmanship in product storytelling.",
+      "source": "https://fashionunited.com/news/fashion/after-the-ballet-flat-the-runway-wants-wedges-shoppers-want-kitten-heels/2026121476288",
+      "image": "https://r.fashionunited.com/2b55YZLWr44qZW--28HuAeeQXCyFHNAnqogZo4hfYDk/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMDcvd2VkZ2VzLWhvbWVwYWdlLWluYWF1ZzM2LTIwMjYtMTItMDcuanhs.jpeg"
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "culture",
+      "title": "Search‑First Brand Discovery Replaces Direct Traffic",
+      "whatIs": "Forecasts that fashion brands will lose up to 50 % of Google referral traffic by 2028 as AI‑generated SERP answers bypass traditional website clicks, forcing brands to compete for visibility within search results themselves.",
+      "why": "Consumers increasingly expect instant answers; brands that embed rich snippets, structured data, and shoppable AI summaries will capture the new “search‑centric” purchase funnel.",
+      "what": "Optimize for AI‑ready SERP features and create shoppable snippets.",
+      "source": "https://fashionunited.com/news/business/fashion-brands-forecast-to-lose-half-of-google-traffic-by-2028/2026121576326",
+      "image": "https://r.fashionunited.com/aQzZrkrsUrstaC-dpR3rBFXskowHO5hRVaGmY-zrnTM/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTUvaGVhZGVyLWFpLWFuc3dlci1waG9uZS0zN2ExajJwNy0yMDI2LTEyLTE1Lmp4bA.jpeg"
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "ai",
+      "title": "Roblox Launches AI‑Powered Game Builder in US",
+      "whatIs": "Roblox rolled out its AI‑driven “Build” tool to U.S. creators, letting anyone generate playable mini‑games from simple text prompts.",
+      "why": "Creators can instantly prototype and publish interactive experiences without coding, opening a flood of AI‑generated game content for brand activations and community events.",
+      "what": "Publish a short “AI‑Built Game” demo series showcasing brand‑themed adventures.",
+      "source": "https://www.tweaktown.com/news/115169/robloxs-ai-powered-game-creator-now-offered-in-us-global-launch-coming-in-2027/index.html",
+      "image": ""
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "ai",
+      "title": "Logie Connects Influencer AI Assistants to Business Data",
+      "whatIs": "Logie introduced a “Connect Your AI” feature that lets Amazon influencers link Claude, ChatGPT or other assistants directly to their earnings, campaign metrics, product catalogs, and video assets.",
+      "why": "Influencers can now generate real‑time performance reports, auto‑draft product copy, and optimize ad spend with AI that reads their own data, dramatically speeding up content planning and ROI tracking.",
+      "what": "Create a “Live AI‑Powered Campaign Dashboard” video showing AI‑generated copy and performance insights for your latest product launch.",
+      "source": "https://www.uticaod.com/press-release/story/154608/logie-lets-amazon-influencers-connect-their-own-ai-assistant-to-their-business-data",
+      "image": ""
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "ai",
+      "title": "Meta Graph API v27 Adds AI‑Disclosure Controls",
+      "whatIs": "Meta’s latest Graph API v27.0 and Marketing API v27.0 release adds a mandatory toggle for marking posts as AI‑generated, plus removes legacy multi‑ID request features.",
+      "why": "Marketers must now embed AI‑generated disclosures at publish time, affecting how sponsored AI‑created assets are presented and tracked on Facebook/Instagram, and ensuring compliance with platform transparency rules.",
+      "what": "Run an A/B test comparing engagement on AI‑disclosed vs. undisclosed posts to gauge audience trust impact.",
+      "source": "https://www.facebook.com/MetaforDevelopers/posts/graph-api-v270-and-marketing-api-v270-are-out-heres-what-to-check-before-you-upg/1596200042540325",
+      "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/922920694_1008456158349429_7713532201624007083_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=EScini8VkXYQ7kNvwG4HDMD&_nc_oc=AdqYVmbUXKVurLfmt8bEWjTTWCYSVkT5_fQlpJQ8eMW_EogYZoXel984Bw7wPfLDfc4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=YTiJrg-28OZLtmazwTAEMg&_nc_ss=7c389&oh=00_AQXAz9kg_ASKS8gRQEsqbOr-oppbJ11RNXFAQj6rMC8GoQ&oe=6B2D1C95"
     }
   ]
 }

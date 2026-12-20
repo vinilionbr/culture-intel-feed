@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-05",
-      "channel": "social",
-      "topics": [
-        "TITLE: TikTok News‑Feed Surge",
-        "TITLE: Threads Live‑Chat Expansion",
-        "TITLE: Meta’s AI‑Generated Mini‑Game App “Pocket”"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "channel": "culture",
-      "topics": [
-        "TITLE: The Return of Touch",
-        "TITLE: AI‑Enabled Personal Agency",
-        "TITLE: Hybrid Physical‑Digital Retail Fusion"
-      ]
-    },
-    {
       "date": "2026-12-06",
       "channel": "culture",
       "topics": [
@@ -367,6 +349,33 @@
         "TITLE: Whalesync Workflows Beta Launches",
         "TITLE: GPT‑6.3 Astra Adds Native Video & 24‑Hour Memory",
         "TITLE: Google Adds AI‑Friendly Publisher Tools"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "social",
+      "topics": [
+        "TITLE: Teens Get Scroll‑Break Reminders on Instagram & Facebook",
+        "TITLE: Pinterest Predicts 2027: Self‑Discovery Aesthetic Surge",
+        "TITLE: TikTok “Comfort Content” Dominates 2027 Trend Report"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "culture",
+      "topics": [
+        "TITLE: “Sleep‑Maxxing” Becomes Core Wellness Goal",
+        "TITLE: Comfort‑Luxury Hybrid Footwear Trend",
+        "TITLE: Search‑First Brand Discovery Replaces Direct Traffic"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "ai",
+      "topics": [
+        "TITLE: Roblox Launches AI‑Powered Game Builder in US",
+        "TITLE: Logie Connects Influencer AI Assistants to Business Data",
+        "TITLE: Meta Graph API v27 Adds AI‑Disclosure Controls"
       ]
     }
   ]
