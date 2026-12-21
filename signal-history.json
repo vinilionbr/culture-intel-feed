@@ -1,33 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-06",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Experiential Art Moves Into Mainstream Spaces",
-        "TITLE: Niche Community Depth Over Broad Reach",
-        "TITLE: AI‑Powered Personalization Becomes Expectation"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "channel": "trends",
-      "topics": [
-        "TITLE: TikTok’s Christmas‑Song Revival",
-        "TITLE: Live Fest 2026 Hashtag Surge",
-        "TITLE: #tecnologia Tech Talk Boom"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "channel": "web3",
-      "topics": [
-        "TITLE: Doodles’ “Post‑Work” Community Playbook",
-        "TITLE: Refik Anadol Teams with Yawanawa for AI‑Art NFT",
-        "TITLE: Coinbase Defends “.BASE” as Brand‑Level Web3 Identifier"
-      ]
-    },
-    {
       "date": "2026-12-07",
       "channel": "culture",
       "topics": [
@@ -376,6 +349,15 @@
         "TITLE: Roblox Launches AI‑Powered Game Builder in US",
         "TITLE: Logie Connects Influencer AI Assistants to Business Data",
         "TITLE: Meta Graph API v27 Adds AI‑Disclosure Controls"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Hybrid Grocery Shopping Becomes the New Norm",
+        "TITLE: Social Commerce Moves From Niche to Mainstream",
+        "TITLE: Private‑Label Acceptance Accelerates Across Demographics"
       ]
     }
   ]

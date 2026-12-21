@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:48:37.164Z",
+  "updated": "2026-12-21T01:55:10.455Z",
   "signals": [
     {
       "date": "2026-08-20",
@@ -9960,6 +9960,36 @@
       "what": "Run an A/B test comparing engagement on AI‑disclosed vs. undisclosed posts to gauge audience trust impact.",
       "source": "https://www.facebook.com/MetaforDevelopers/posts/graph-api-v270-and-marketing-api-v270-are-out-heres-what-to-check-before-you-upg/1596200042540325",
       "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/922920694_1008456158349429_7713532201624007083_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=EScini8VkXYQ7kNvwG4HDMD&_nc_oc=AdqYVmbUXKVurLfmt8bEWjTTWCYSVkT5_fQlpJQ8eMW_EogYZoXel984Bw7wPfLDfc4&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=YTiJrg-28OZLtmazwTAEMg&_nc_ss=7c389&oh=00_AQXAz9kg_ASKS8gRQEsqbOr-oppbJ11RNXFAQj6rMC8GoQ&oe=6B2D1C95"
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "culture",
+      "title": "Hybrid Grocery Shopping Becomes the New Norm",
+      "whatIs": "Consumers are blending online ordering, curb‑side pickup, and in‑store visits into a seamless “hybrid” grocery routine, reshaping retail logistics and brand touchpoints.",
+      "why": "The desire for convenience without sacrificing immediacy reflects a post‑pandemic expectation for fluid, choice‑rich experiences that blur digital and physical boundaries.",
+      "what": "Build omnichannel content that syncs in‑store, delivery, and pickup narratives.",
+      "source": "https://tgmresearch.com/top-grocery-consumer-trends.html",
+      "image": "https://tgmresearch.com/images/library/blog/grocery-consumer-trends/top-grocery-consumer-trends.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "culture",
+      "title": "Social Commerce Moves From Niche to Mainstream",
+      "whatIs": "Shopping directly within social platforms has shifted from experimental pilots to a core sales channel, with brands leveraging AI‑driven recommendation engines and creator collaborations to close the purchase loop instantly.",
+      "why": "Gen Z and Millennials now expect frictionless buying experiences where discovery, influence, and checkout happen in one scroll, redefining the brand‑consumer relationship.",
+      "what": "Prioritize shoppable video and AI‑personalised creator feeds.",
+      "source": "https://www.glossy.co/announcement/glossy-50-2026-the-people-who-shaped-fashion-and-beauty-this-year",
+      "image": "https://www.glossy.co/wp-content/uploads/sites/4/2026/12/Glossy-50-banner_2026.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "culture",
+      "title": "Private‑Label Acceptance Accelerates Across Demographics",
+      "whatIs": "Shoppers increasingly trust and choose retailer‑owned brands for quality and price, turning private‑label products into a growth engine rather than a budget fallback.",
+      "why": "Rising value consciousness and transparent sourcing drive consumers to view private labels as credible, sustainable alternatives, reshaping brand‑category hierarchies.",
+      "what": "Co‑create limited‑edition lines with retailer brands to tap credibility.",
+      "source": "https://tgmresearch.com/top-grocery-consumer-trends.html",
+      "image": "https://tgmresearch.com/images/library/blog/grocery-consumer-trends/top-grocery-consumer-trends.jpg"
     }
   ]
 }
