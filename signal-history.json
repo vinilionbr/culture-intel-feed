@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-07",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Anticipation‑Driven Consumption",
-        "TITLE: Control‑Centric Subscription Fatigue",
-        "TITLE: AI‑Mediated Personal Agency Over Synthetic Uniformity"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "channel": "trends",
-      "topics": [
-        "TITLE: “Paper Moon Static” Uplift Challenge",
-        "TITLE: #tecnologia Spike – Tech‑Explainer Burst",
-        "TITLE: Wham! “Last Christmas” Retro Remix Trend"
-      ]
-    },
-    {
       "date": "2026-12-08",
       "channel": "culture",
       "topics": [
@@ -358,6 +340,42 @@
         "TITLE: Hybrid Grocery Shopping Becomes the New Norm",
         "TITLE: Social Commerce Moves From Niche to Mainstream",
         "TITLE: Private‑Label Acceptance Accelerates Across Demographics"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "social",
+      "topics": [
+        "TITLE: TikTok Tests Comment‑Rich Search",
+        "TITLE: YouTube Rolls Out Insights Dashboard",
+        "TITLE: Meta Adds Scroll‑Break Reminders for Teens"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Financial‑Stress Fatigue Fuels Value‑First Shopping",
+        "TITLE: Aging‑Consumer Food Pivot",
+        "TITLE: AI‑Mediated Conversational Commerce Becomes Expectation"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “Paper Moon Static” TikTok Sound Surge",
+        "TITLE: Inflation‑Anxiety Talk‑Back Trend",
+        "TITLE: Wedge‑Heel Revival on the Runway"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "ai",
+      "topics": [
+        "TITLE: Instagram Muse AI Reels Assistant",
+        "TITLE: Zawa AI Video & Social Post Generator",
+        "TITLE: Google Publisher AI Discovery Toolkit"
       ]
     }
   ]
