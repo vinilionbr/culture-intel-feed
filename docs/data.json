@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:48:21.768Z",
+  "updated": "2026-12-23T03:11:23.241Z",
   "signals": [
     {
       "date": "2026-08-20",
@@ -10110,6 +10110,66 @@
       "what": "Run the new AI headline generator on your next blog post and publish the AI‑suggested meta description.",
       "source": "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092",
       "image": ""
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "social",
+      "title": "True‑Crime Shorts Ignite Cross‑Platform Buzz",
+      "whatIs": "TikTok — Three‑minute documentary‑style reels (under 60 seconds) that blend rapid narration with on‑screen text, now being repurposed on Instagram Reels and YouTube Shorts.",
+      "why": "The bite‑size true‑crime hook taps curiosity and the “story‑in‑a‑minute” mindset, driving 3‑5× higher completion rates and cross‑platform shares, fueling rapid audience growth.",
+      "what": "Produce a 45‑second “case‑in‑a‑minute” video with bold captions and launch simultaneously on TikTok, Reels, and Shorts.",
+      "source": "https://www.usatoday.com/press-release/story/62938/patrick-hinds-brings-three-minute-true-crime-stories-to-tiktok-instagram-and-youtube-with-the-crime",
+      "image": ""
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "social",
+      "title": "AI‑Text Scheduler Powers 100+ Posts Daily",
+      "whatIs": "LinkedIn — Creators are using AI‑driven SMS agents (e.g., Stanley) to draft and schedule bulk posts for Threads, X, and LinkedIn without writing new copy.",
+      "why": "Automating copy generation cuts production time > 80% while maintaining algorithmic relevance, prompting a surge in high‑frequency posting and amplified reach.",
+      "what": "Test an AI‑text scheduler to queue at least 20 posts for the week across LinkedIn, Threads, and X.",
+      "source": "https://www.linkedin.com/posts/colby-kultgen_i-just-scheduled-117-posts-on-threads-and-activity-7534239579378188289-_TmA",
+      "image": "https://dms.licdn.com/playlist/vid/v2/D5605AQFX5GLT0govZQ/thumbnail-with-play-button-overlay-high/B56aI7.65DKsC4-/0/1796302688781?e=2147483647&v=beta&t=nokvBVy1JCZs0SFArXI-FVQFWzui3gQliV6p1a7UOFk"
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "social",
+      "title": "New Teen Safety Controls Roll Out on Instagram & Facebook",
+      "whatIs": "Instagram — Built‑in “Parental Approval” toggle and “Content Age‑Gate” that require teen users (13‑15) to obtain guardian consent before posting or viewing certain features.",
+      "why": "The added friction reshapes the teen content funnel, prompting creators to pivot toward “family‑approved” formats and leverage the new consent badge for trust signals.",
+      "what": "Add a visible “Parent‑Approved” badge to teen‑focused reels to boost algorithmic favorability.",
+      "source": "https://abcnews.com/GMA/News/instagram-facebook-add-new-safety-features-teens/story?id=138954276",
+      "image": "https://i.abcnewsfe.com/a/25875ec9-2238-4132-b143-7bc51c59d9bf/meta-ap-er-261215_1797371916761_hpMain_16x9.jpg?w=1600"
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "culture",
+      "title": "Holiday Shopping Is Becoming Curated Experiences",
+      "whatIs": "Black‑Friday’s traditional door‑buster rush is fading; shoppers now prioritize curated, experience‑driven deals discovered through personalized online feeds and community recommendations.",
+      "why": "Millennials and Gen Z view holiday consumption as a social ritual, seeking authenticity and relevance over sheer price‑cut frenzy, driving brands to embed storytelling and community‑built value into promotions.",
+      "what": "Build immersive, story‑centric “holiday‑experience” campaigns.",
+      "source": "https://www.nbcnews.com/select/shopping/what-is-black-friday-rcna611184",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261117-cyber-monday-history-oo-main-07cf63.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "culture",
+      "title": "AI Answers Are Eroding Direct Search Traffic",
+      "whatIs": "Google’s AI‑driven answer boxes are cutting brand click‑throughs; fashion sites (and others) are projected to lose up to 50 % of organic traffic by 2028 as users get answers without visiting external sites.",
+      "why": "Consumers expect instant answers, reducing the role of brand‑owned webpages as the first touchpoint; brands must become the source of AI‑ready knowledge rather than relying on traditional SEO.",
+      "what": "Optimize content for AI snippets and build authoritative knowledge hubs.",
+      "source": "https://fashionunited.com/news/business/fashion-brands-forecast-to-lose-half-of-google-traffic-by-2028/2026121576326",
+      "image": "https://r.fashionunited.com/aQzZrkrsUrstaC-dpR3rBFXskowHO5hRVaGmY-zrnTM/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTUvaGVhZGVyLWFpLWFuc3dlci1waG9uZS0zN2ExajJwNy0yMDI2LTEyLTE1Lmp4bA.jpeg"
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "culture",
+      "title": "Quiet‑Comfort Footwear Is Dominating Search",
+      "whatIs": "Google Trends data shows sustained double‑digit growth in searches for ballet flats and kitten heels in 2026, signalling a long‑term shift toward understated, comfort‑focused footwear over high‑fashion statement shoes.",
+      "why": "Post‑pandemic consumers prioritize health‑centric style and “quiet luxury,” favoring versatile, low‑profile designs that blend comfort with subtle elegance—an enduring preference across demographics.",
+      "what": "Highlight comfort‑luxury narratives in footwear collections.",
+      "source": "https://fashionunited.com/news/fashion/after-the-ballet-flat-the-runway-wants-wedges-shoppers-want-kitten-heels/2026121476288",
+      "image": "https://r.fashionunited.com/2b55YZLWr44qZW--28HuAeeQXCyFHNAnqogZo4hfYDk/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMDcvd2VkZ2VzLWhvbWVwYWdlLWluYWF1ZzM2LTIwMjYtMTItMDcuanhs.jpeg"
     }
   ]
 }

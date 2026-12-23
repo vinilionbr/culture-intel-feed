@@ -1,15 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-08",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Heritage Craft Revival as Wellness Anchor",
-        "TITLE: Longevity‑Driven Upgrade Decisions",
-        "TITLE: Control‑Centric Consumption Models"
-      ]
-    },
-    {
       "date": "2026-12-09",
       "channel": "culture",
       "topics": [
@@ -376,6 +367,24 @@
         "TITLE: Instagram Muse AI Reels Assistant",
         "TITLE: Zawa AI Video & Social Post Generator",
         "TITLE: Google Publisher AI Discovery Toolkit"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "social",
+      "topics": [
+        "TITLE: True‑Crime Shorts Ignite Cross‑Platform Buzz",
+        "TITLE: AI‑Text Scheduler Powers 100+ Posts Daily",
+        "TITLE: New Teen Safety Controls Roll Out on Instagram & Facebook"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Holiday Shopping Is Becoming Curated Experiences",
+        "TITLE: AI Answers Are Eroding Direct Search Traffic",
+        "TITLE: Quiet‑Comfort Footwear Is Dominating Search"
       ]
     }
   ]
