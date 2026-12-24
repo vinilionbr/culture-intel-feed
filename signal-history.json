@@ -1,33 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-09",
-      "channel": "culture",
-      "topics": [
-        "TITLE: AI‑Assisted Autonomy, Not Synthetic Uniformity",
-        "TITLE: DIY Digital Service Economy",
-        "TITLE: Meaning‑Driven Creative Movements"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "channel": "ai",
-      "topics": [
-        "TITLE: Meta Muse Ember 1.1 Cuts Costs, Boosts Quality",
-        "TITLE: Google Nano Banana 3 Enables Step‑by‑Step Image Refinement",
-        "TITLE: Nvidia Nemotron 4 Open‑Weight Models Open Up Custom Creator Tools"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "channel": "web3",
-      "topics": [
-        "TITLE: AstroBuddy Teams Up with Hostpay SOL",
-        "TITLE: Chiliz Adds SBI DigiTrust as Validator",
-        "TITLE: DJs Eye NFT‑Powered Music Drops"
-      ]
-    },
-    {
       "date": "2026-12-10",
       "channel": "culture",
       "topics": [
@@ -385,6 +358,33 @@
         "TITLE: Holiday Shopping Is Becoming Curated Experiences",
         "TITLE: AI Answers Are Eroding Direct Search Traffic",
         "TITLE: Quiet‑Comfort Footwear Is Dominating Search"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Psychological Shelter – Safety‑First Consumption",
+        "TITLE: Maximalist Self‑Expression Among Gen Z",
+        "TITLE: APAC’s Value‑Driven Authenticity Pivot"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “Boom Clap” Charli XCX Speed‑Up",
+        "TITLE: $54 Lobster Salad Challenge",
+        "TITLE: “Losing Our Baby Faces Together” Meme"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "channel": "ai",
+      "topics": [
+        "TITLE: Meta AI Adds Instant Hindi Dubbing for Reels",
+        "TITLE: Runway Unveils Real‑Time Text‑to‑Video Editing",
+        "TITLE: Canva Dream Lab Packs 16 AI Creatives in One Hub"
       ]
     }
   ]
