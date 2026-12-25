@@ -1,42 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-10",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Community Participation Becomes Credibility Currency",
-        "TITLE: Demand Fragmentation into Value‑Tier Niches",
-        "TITLE: AI‑Mediated Emotional Support Replaces Traditional Dating"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "channel": "trends",
-      "topics": [
-        "TITLE: Finneas “My Moon My Man” TikTok Surge",
-        "TITLE: Yorm “Classic Deep House” Club‑Vibe Trend (UK)",
-        "TITLE: #teamworkmakesthedreamwork Hashtag Wave"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "channel": "ai",
-      "topics": [
-        "TITLE: TikTok Rolls Out AI Transparency & Likeness Detection",
-        "TITLE: Alibaba Unveils HappyWan 45‑Second AI Video Model",
-        "TITLE: Basis Expands Compass AI for End‑to‑End Ad Lifecycle"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "channel": "web3",
-      "topics": [
-        "TITLE: Chiliz Expands Fan‑Token Reach in Japan",
-        "TITLE: Animoca’s “Minds” Offer Portable AI Personas",
-        "TITLE: Impauer Launches Browser‑Based Asset Manager & Rewards"
-      ]
-    },
-    {
       "date": "2026-12-11",
       "channel": "social",
       "topics": [
@@ -385,6 +349,42 @@
         "TITLE: Meta AI Adds Instant Hindi Dubbing for Reels",
         "TITLE: Runway Unveils Real‑Time Text‑to‑Video Editing",
         "TITLE: Canva Dream Lab Packs 16 AI Creatives in One Hub"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "social",
+      "topics": [
+        "TITLE: X Hides Feed View Counts",
+        "TITLE: YouTube Shorts Gets Custom Thumbnails for All",
+        "TITLE: “Dear Santa” Challenge Dominates TikTok"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Sacred Solitude & Self‑Relationship Movement",
+        "TITLE: Micro‑Community Aesthetic Ecosystems",
+        "TITLE: Immersive AR/VR Cultural Consumption"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "trends",
+      "topics": [
+        "TITLE: Charli X CX “Boom Clap” Speed‑Up",
+        "TITLE: MLB Lockout Hashtag Surge",
+        "TITLE: “Freaked Out” Fat Papi Challenge"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "ai",
+      "topics": [
+        "TITLE: SwitchFill – Video‑Only Generative Fill",
+        "TITLE: ElevenMusic – Targeted Song Segment Regeneration",
+        "TITLE: GPT‑Image‑2.6 – Multi‑Turn Conversational Photo Editing"
       ]
     }
   ]
