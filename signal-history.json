@@ -1,33 +1,6 @@
 {
   "signals": [
     {
-      "date": "2026-12-11",
-      "channel": "social",
-      "topics": [
-        "TITLE: Instagram Effect Builder Launches AI Effects",
-        "TITLE: X Android Adds 18‑Month Post‑Scheduling",
-        "TITLE: LinkedIn “One‑Click Reaction Beyond Network” Test"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "channel": "culture",
-      "topics": [
-        "TITLE: Mobile‑First Social Discovery Dominates Purchase Funnel",
-        "TITLE: Sustainability Becomes Trust Currency",
-        "TITLE: Community Arts Residencies as Brand Credibility Hubs"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "channel": "trends",
-      "topics": [
-        "TITLE: Finneas “My Moon My Man” TikTok Surge",
-        "TITLE: Mariah Carey Christmas Comeback",
-        "TITLE: Paper Moon Static Reel Trend"
-      ]
-    },
-    {
       "date": "2026-12-12",
       "channel": "culture",
       "topics": [
@@ -385,6 +358,33 @@
         "TITLE: SwitchFill – Video‑Only Generative Fill",
         "TITLE: ElevenMusic – Targeted Song Segment Regeneration",
         "TITLE: GPT‑Image‑2.6 – Multi‑Turn Conversational Photo Editing"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "culture",
+      "topics": [
+        "TITLE: Maximalist Extravagance as Identity Code",
+        "TITLE: Human‑First Authenticity vs. AI Saturation",
+        "TITLE: Ecosystem‑Integrated, Long‑Term Value Preference"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "trends",
+      "topics": [
+        "TITLE: “Talking Body” TikTok Takeover",
+        "TITLE: #ai art Surge 847%",
+        "TITLE: “My Life, My Rules” Remix 2026"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "web3",
+      "topics": [
+        "TITLE: Puma Teams with 10KTF for Virtual Streetwear Shop",
+        "TITLE: Holoworld AI Unveils App‑Store for Blockchain‑Backed Creators",
+        "TITLE: Community‑First NFT Drop Blueprint Gains Traction"
       ]
     }
   ]
